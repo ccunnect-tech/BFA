@@ -2,6 +2,7 @@
 
 Slides: [`docs/class-7-slides.pptx`](docs/class-7-slides.pptx)
 Project: [`example/my-portfolio`](example/my-portfolio)
+Homework: [`homework/README.md`](homework/README.md): build your own portfolio in React, ready to deploy next class
 
 Each slide explains one React idea. The links below open the place in the portfolio
 where that idea is used. Links with `#L10` open at that line on GitHub; in VS Code,
