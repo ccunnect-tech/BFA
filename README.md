@@ -122,6 +122,20 @@ Start with [`class-7/README.md`](class-7/README.md): each slide, with links to w
 | [`docs/`](class-7/docs) | Class slides. Every slide shows real code from the example and the file it comes from. |
 | [`example/my-portfolio/`](class-7/example/my-portfolio) | The Class 6 portfolio, grown so that every topic is in it. Each place is marked with a `React topic:` comment, and its README has a table of where each topic is. In that folder run `npm install`, then `npm run dev`. |
 
+## Class 8: deploy your portfolio, and finish the course
+
+**What we cover:** putting the portfolio online with a real link. `npm run build` and the `dist` folder, all the site content in `public/data/` (`portfolio.json` and `resume.pdf`) loaded by a `usePortfolio` hook, publishing the project to GitHub with GitHub Desktop, deploying on Vercel (the free `*.vercel.app` address), updating the site by pushing again, and using the link on your CV and LinkedIn. Then a look back at the 8 weeks.
+
+Start with [`class-8/README.md`](class-8/README.md): each slide, with links to the project.
+
+**What is in the `class-8` folder**
+
+| Folder | What it is |
+|--------|------------|
+| [`docs/`](class-8/docs) | Class slides. |
+| [`example/my-portfolio/`](class-8/example/my-portfolio) | The Class 7 portfolio, ready to deploy: all its content is in `public/data/`. Its README has the short steps to run it, change it and deploy it. |
+| [`homework/`](class-8/homework) | Put your own data and resume in the project, deploy it, and send your link to the group. |
+
 ---
 
 ## What you need
